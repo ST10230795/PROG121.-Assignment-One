@@ -9,7 +9,7 @@ import java.awt.*;
 
 public class LoginAndRegister {
     private static JFrame frame;
-    private static JPanel loginPanel, registerPanel, homePanel;
+    private static JPanel loginPanel, registerPanel, homePanel;  
 
     private static JTextField loginUsernameField;
     private static JPasswordField loginPasswordField;
